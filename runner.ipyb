@@ -1,0 +1,8 @@
+import importlib, saxs_waxs_v3 as m
+importlib.reload(m)
+
+m.SAMPLE = ["Sample1", "Sample1", "Sample1" ]   # multiple samples
+m.SHOW_PEAKS = False
+m.SAVE_IMAGE = True
+
+m.plot_samples_split();
