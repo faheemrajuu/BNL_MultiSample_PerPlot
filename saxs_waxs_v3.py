@@ -11,8 +11,8 @@ import plotly.graph_objects as go
 # ==========================================================
 # USER HANDLES
 # ==========================================================
-FILE = Path("UniLvr_AllSamples_BNLData.xlsx")
-SAMPLE = "C12"  # name or 0-based index, OR list/tuple of these
+FILE = Path("YourExcelInputFile.xlsx")
+SAMPLE = "YourSampleName"  # name or 0-based index, OR list/tuple of these
 X_SPLIT = 1.0
 X_MIN = None
 X_MAX = None
@@ -45,26 +45,26 @@ WAXS_PROM_FRAC = 0.02
 # COLORS (PURES = dull, MIXTURES = vivid)
 # ==========================================================
 PURE_COLOR_MAP = {
-    "C12":  "#6B8FB8",  # muted blue-gray
-    "C18":  "#B8896B",  # muted orange-brown
-    "C181": "#6F9A84",  # muted green-gray
+    "Sample1":  "#6B8FB8",  # muted blue-gray
+    "Sample2":  "#B8896B",  # muted orange-brown
+    "Sample3": "#6F9A84",  # muted green-gray
 }
 
 MIX_COLOR_MAP = {
-    # Ternary mixes (numeric headers)
-    "8515.0": "#D55E00",  # vivid orange
-    "7030.0": "#0072B2",  # vivid blue
-    "6040.0": "#009E73",  # vivid green
-    "5050.0": "#CC79A7",  # vivid magenta
-    "1090.0": "#56B4E9",  # vivid cyan
+    # More Samples
+    "Sample4.0": "#D55E00",  # vivid orange
+    "Sample5.0": "#0072B2",  # vivid blue
+    "Sample6.0": "#009E73",  # vivid green
+    "Sample7.0": "#CC79A7",  # vivid magenta
+    "Sample8.0": "#56B4E9",  # vivid cyan
 
-    # Binary mixes (string headers)
-    "C12C181_5050": "#E69F00",  # amber
-    "C12C18_5050":  "#332288",  # deep indigo
-    "C12C18_8515":  "#117733",  # deep green
-    "C12C18_8020":  "#882255",  # wine
-    "C12C18_2674":  "#44AA99",  # teal
-    "C18C181_5050": "#000000",  # black
+    # More Samples
+    "Sample9": "#E69F00",  # amber
+    "Sample10":  "#332288",  # deep indigo
+    "Sample11":  "#117733",  # deep green
+    "Sample12":  "#882255",  # wine
+    "Sample13":  "#44AA99",  # teal
+    "Sample14": "#000000",  # black
 }
 
 DEFAULT_MIX_COLOR = "#999999"
